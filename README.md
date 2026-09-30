@@ -1,0 +1,3 @@
+## Overview
+
+**Agricultural Yield and Cost Analysis System (AYCAS)** is a data-driven decision support system designed to track agricultural operations, analyze input costs, and optimize crop yields through weather and harvest correlations. The platform centralizes field management, seasonal inputs (seeds, fertilizers, fuel), and transport logistics into a relational database architecture. By evaluating production expenses alongside local climate data and harvest outputs, it empowers agricultural managers to identify key cost drivers, benchmark parcel efficiency, and maximize overall operational profitability.
